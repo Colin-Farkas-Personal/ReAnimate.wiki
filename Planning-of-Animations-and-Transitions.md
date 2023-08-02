@@ -11,7 +11,7 @@ A collection of the animations and transitions that should exist on the library.
 - To UPPER lower
 
 **Number**
-- Smooth Asc./Desc.
+- Smooth Asc./Desc. - (min, max, "asc"|"desc", duration, smoothValue)
 - Jump numbers
 - Smooth floor/decumals
 
