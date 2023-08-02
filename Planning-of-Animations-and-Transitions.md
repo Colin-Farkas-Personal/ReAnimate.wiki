@@ -1,4 +1,3 @@
-# Planning of Animations and Transitions
 A collection of the animations and transitions that should exist on the library.
 
 * **Transition** - The movement when state updates, or on an event.
