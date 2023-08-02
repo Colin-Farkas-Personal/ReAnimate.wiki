@@ -5,9 +5,6 @@ A collection of the animations and transitions that should exist on the library.
 * **Animation** - A combination of transitions, which also can be indefinite.
 
 ## Text animations (data animations)
-<String>
-<Numbers>
-
 **String**
 - Decrypt
 - Invert to right
@@ -19,10 +16,10 @@ A collection of the animations and transitions that should exist on the library.
 - Smooth floor/decumals
 
 ## Element animations
-text-element, div-element, event-element (button, input etc)
-
 - Fade in/out
 - Move in/out
-- Fade
-- Move
-- Scale
+- Scale in/out
+
+## Chain animations
+- data animations
+- element animations
