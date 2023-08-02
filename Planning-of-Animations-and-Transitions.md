@@ -4,14 +4,25 @@ A collection of the animations and transitions that should exist on the library.
 * **Transition** - The movement when state updates, or on an event.
 * **Animation** - A combination of transitions, which also can be indefinite.
 
-## Text animations
-- String
-- Numbers
-### String
+## Text animations (data animations)
+<String>
+<Numbers>
+
+**String**
 - Decrypt
 - Invert to right
 - To UPPER lower
-### Number
+
+**Number**
 - Smooth Asc./Desc.
 - Jump numbers
 - Smooth floor/decumals
+
+## Element animations
+text-element, div-element, event-element (button, input etc)
+
+- Fade in/out
+- Move in/out
+- Fade
+- Move
+- Scale
