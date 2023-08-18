@@ -1,4 +1,4 @@
-A collection of the animations and transitions that should exist on the library.
+A collection of the animations and transitions in the library.
 
 * **Transition** - The movement when state updates, or on an event.
 * **Animation** - A combination of transitions, which also can be indefinite.
@@ -11,7 +11,7 @@ A collection of the animations and transitions that should exist on the library.
 - To UPPER lower
 
 **Number**
-- Smooth Asc./Desc. - (min, max, "asc"|"desc", duration, smoothValue)
+- Smooth Asc./Desc. - (transitionFrom, transitionTo, duration, transitionType)
 - Jump numbers
 - Smooth floor/decumals
 
