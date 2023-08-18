@@ -4,7 +4,7 @@ A collection of the animations and transitions in the library.
 * **Animation** - A combination of transitions, which also can be indefinite.
 * **Router animations** - Animations accuring when changin link.
 
-## Text animations (data animations)
+## Text animations
 **String**
 - Decrypt
 - Invert to right
