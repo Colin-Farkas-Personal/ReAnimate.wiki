@@ -4,7 +4,9 @@ A collection of the animations and transitions in the library.
 * **Animation** - A combination of transitions, which also can be indefinite.
 * **Router animations** - Animations accuring when changin link.
 
-## Text animations
+## Text transitions
+Transitions that effect the value itself.
+
 **String**
 - Decrypt
 - Invert to right
@@ -15,11 +17,15 @@ A collection of the animations and transitions in the library.
 - Jump numbers
 - Smooth floor/decumals
 
-## Element animations
+## Element transition
+Transitions that effect elements.
+
 - Fade in/out
 - Move in/out
 - Scale in/out
 
 ## Chain animations
+Combining multiple animations.
+
 - data animations
 - element animations
